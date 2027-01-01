@@ -11,7 +11,7 @@ jobs:
   mac:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: brew install fpc openssl@3
       - run: ./test.sh
       - name: Gmail's server is trusted
@@ -29,6 +29,6 @@ jobs:
   linux:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fp-compiler fp-units-base fp-units-fcl fp-units-net fp-units-rtl
       - run: ./test.sh

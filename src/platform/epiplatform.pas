@@ -49,16 +49,16 @@ const
 
 function SecKeychainFindGenericPassword(Keychain: Pointer; ServiceLen: UInt32; ServiceName: PChar;
   AccountLen: UInt32; AccountName: PChar; PasswordLen: PUInt32; PasswordData: PPointer;
-  Item: PPointer): Int32; cdecl; external name '_SecKeychainFindGenericPassword';
+  Item: PPointer): Int32; cdecl; external name 'SecKeychainFindGenericPassword';
 function SecKeychainAddGenericPassword(Keychain: Pointer; ServiceLen: UInt32; ServiceName: PChar;
   AccountLen: UInt32; AccountName: PChar; PasswordLen: UInt32; PasswordData: Pointer;
-  Item: PPointer): Int32; cdecl; external name '_SecKeychainAddGenericPassword';
+  Item: PPointer): Int32; cdecl; external name 'SecKeychainAddGenericPassword';
 function SecKeychainItemModifyContent(Item, Attributes: Pointer; Len: UInt32;
-  Data: Pointer): Int32; cdecl; external name '_SecKeychainItemModifyContent';
-function SecKeychainItemDelete(Item: Pointer): Int32; cdecl; external name '_SecKeychainItemDelete';
+  Data: Pointer): Int32; cdecl; external name 'SecKeychainItemModifyContent';
+function SecKeychainItemDelete(Item: Pointer): Int32; cdecl; external name 'SecKeychainItemDelete';
 function SecKeychainItemFreeContent(Attributes, Data: Pointer): Int32;
-  cdecl; external name '_SecKeychainItemFreeContent';
-procedure CFRelease(Item: Pointer); cdecl; external name '_CFRelease';
+  cdecl; external name 'SecKeychainItemFreeContent';
+procedure CFRelease(Item: Pointer); cdecl; external name 'CFRelease';
 
 procedure Check(Status: Int32);
 begin
