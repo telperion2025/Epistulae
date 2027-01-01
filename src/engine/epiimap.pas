@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { A client for IMAP, the protocol for reading mail on a server (RFC 3501).
 
   Mailboxes are opened with EXAMINE and messages fetched with PEEK, so looking

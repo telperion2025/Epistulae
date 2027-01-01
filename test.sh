@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 # Builds everything and runs the tests. Needs the openssl command for
 # throwaway certificates.
 set -e

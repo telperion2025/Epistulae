@@ -53,3 +53,7 @@ in `~/Library/Application Support/Epistulae/accounts.ini`.
 - `src/platform`: what differs between systems, such as the Keychain.
 - `src/cli`: the command-line tool.
 - `tests`: run with `./test.sh`, against a stand-in mail server.
+
+## Licence
+
+Copyright (c) 2026 Andrew Christison, under the MIT licence: see [LICENSE](LICENSE).

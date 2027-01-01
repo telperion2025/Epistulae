@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { Reading mail messages: header fields, and the text a person wants to see. }
 unit EpiMessage;
 

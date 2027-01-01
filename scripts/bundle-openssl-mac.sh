@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 # Puts Homebrew's OpenSSL beside the program in the folder given, so that it
 # also runs on a Mac without Homebrew. The program looks there first.
 set -e

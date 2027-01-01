@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { The few OpenSSL functions Epistulae uses, loaded when first needed.
 
   Free Pascal's own openssl unit looks for unversioned library names. On a Mac

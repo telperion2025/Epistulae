@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 unit TestImap;
 
 {$mode objfpc}{$H+}
