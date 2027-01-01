@@ -1,0 +1,34 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install fpc openssl@3
+      - run: ./test.sh
+      - name: Gmail's server is trusted
+        run: EPISTULAE_TEST_NETWORK=1 build/runtests --suite=TNetworkTest
+      - name: Runs without Homebrew
+        run: |
+          mkdir -p dist/epistulae
+          cp build/epistulae dist/epistulae/
+          scripts/bundle-openssl-mac.sh dist/epistulae
+          otool -L dist/epistulae/*
+          if otool -L dist/epistulae/* | grep -E '^\s+(/opt/homebrew|/usr/local)'; then exit 1; fi
+          sudo mv "$(brew --prefix)/Cellar/openssl@3" /tmp/openssl-hidden
+          dist/epistulae/epistulae version | tee version.txt
+          grep -q 'dist/epistulae/libssl' version.txt
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fp-compiler fp-units-base fp-units-fcl fp-units-net fp-units-rtl
+      - run: ./test.sh
