@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { What differs from one system to another: where settings live, and where
   passwords are kept. On the Mac that is the Keychain. Elsewhere nothing keeps
   them yet, and the program asks each time. }

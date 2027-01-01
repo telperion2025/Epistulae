@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { An encrypted connection to a mail server.
 
   A server is trusted in one of two ways. Ordinary servers such as Gmail's

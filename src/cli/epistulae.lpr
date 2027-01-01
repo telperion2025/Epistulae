@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { The command-line tool: signs in to Gmail and Proton and shows mail. It
   changes nothing in the mailboxes it reads. }
 program Epistulae;

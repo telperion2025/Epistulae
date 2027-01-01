@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 # Makes throwaway certificates for the tests in the folder given.
 set -e
 mkdir -p "$1"

@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { The mail accounts and how to reach them. Passwords are not kept here. }
 unit EpiAccounts;
 

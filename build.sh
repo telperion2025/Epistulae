@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 # Builds the command-line tool as build/epistulae.
 set -e
 cd "$(dirname "$0")"

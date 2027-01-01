@@ -1,3 +1,4 @@
+{ Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE. }
 { A stand-in for a mail server, in a thread of the test program. It knows just
   enough IMAP for the client to talk to, and can misbehave on request. }
 unit FakeServer;
